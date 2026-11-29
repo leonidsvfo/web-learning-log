@@ -132,3 +132,41 @@
     *   `split()` and `join()`
     *   `reduce()` and the accumulator
     *   `some()`, `every()`, `Array.isArray()`, and method chaining
+
+---
+
+### Week 6: DOM Manipulation & Events
+
+*   **The DOM:**
+    *   Tree of nodes: parent, children and siblings
+    *   JavaScript changes the DOM, not the HTML file
+    *   Selecting nodes: `querySelector()`, `querySelectorAll()` and relationships (`firstElementChild`, `previousElementSibling`)
+    *   NodeList vs. array, and converting with `Array.from()` or the spread operator
+    *   Creating, inserting and removing elements: `createElement()`, `appendChild()`, `insertBefore()`, `removeChild()`
+    *   Altering elements: `style`, `setAttribute()`, `getAttribute()`, `removeAttribute()`, `classList` (`add`, `remove`, `toggle`)
+    *   `textContent` vs. `innerHTML` and the XSS risk
+    *   When the script runs: script at the bottom of `body` or `defer` in `head`
+*   **Callbacks:**
+    *   Functions as first class citizens and callbacks as arguments
+    *   Anonymous functions and arrow functions (the two shortening rules)
+    *   How `forEach` and `map` work under the hood
+    *   Passing a function by name, without parentheses
+*   **Events:**
+    *   Three ways to handle them: HTML attribute, `on<event>` property and `addEventListener` (the preferred one)
+    *   Adding listeners to a group of nodes
+    *   The `event` object: `type`, `target`, `currentTarget`, `bubbles`, `cancelable`, `eventPhase`
+    *   Event flow: capturing, target and bubbling phases
+    *   `preventDefault()` vs. `stopPropagation()`
+*   **Mouse & Keyboard Events:**
+    *   Mouse events: `mousedown`, `mouseup`, `click`, `dblclick`, `mousemove`, `wheel`
+    *   `mouseover`/`mouseout` vs. `mouseenter`/`mouseleave`
+    *   `event.button`, modifier keys (`shiftKey`, `ctrlKey`, `altKey`, `metaKey`) and coordinates (`screenX`/`clientX`)
+    *   Keyboard events: `keydown`, `keyup`, `keypress`, firing order, and `event.key` vs. `event.code`
+*   **Advanced Events:**
+    *   Event delegation: one listener on the parent using bubbling and `event.target`
+    *   Generating events with `Event`, `MouseEvent` and `dispatchEvent()`, and `isTrusted`
+    *   Custom events with `CustomEvent` and the `detail` property
+*   **Project: Etch-a-Sketch:**
+    *   Grid of divs created in a loop, with the total number of squares calculated as `number * number`
+    *   Random color and progressive darkening (`brightness()` filter) on `mouseover`
+    *   Button to choose the grid size (max 100 × 100)
