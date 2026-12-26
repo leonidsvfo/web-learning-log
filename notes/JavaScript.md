@@ -258,7 +258,7 @@ You can think of an object as a machine:
 
 # Prototypes, Inheritance and `this` in JavaScript
 
-## 1. The basic idea
+## 1. Prototypes explained
 
 You often have an object that works and want another one that is **similar, with something extra**, without copying everything. JavaScript does this by linking objects together.
 
